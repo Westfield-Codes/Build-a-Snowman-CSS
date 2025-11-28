@@ -1,0 +1,101 @@
+html {
+  height: 100%;
+  width: 100%;
+}
+
+#snowman {
+  margin:auto;
+  border:3px dashed red;
+  position:relative;
+  height:535px;
+  width:304px;
+}
+
+/*coloring */
+.circle {
+  display: block;
+  background: black;
+  border-radius: 50%;
+  height: 300px;
+  width: 300px;
+  margin: 0;
+  background: radial-gradient(circle at 100px 100px, #5cabff, #000);
+}
+
+/* color customizations */
+.circle {
+  background: radial-gradient(circle at 100px 100px, #fff, #ccc);
+  border:1px solid #000;
+}
+.eye {
+  background: black;
+  border-radius: 50%;
+  width:10px;
+  height:10px;
+  }
+
+#nose {
+  background-image:url(carrot.png);
+  background-size:contain;
+  background-repeat:no-repeat;
+  position:absolute;
+}
+
+/* size customizations */
+
+#head {
+  width:100px;
+  height:100px;
+  background: radial-gradient(circle at 30px 30px, #fff, #ccc);
+}
+
+#thorax {
+  width:200px;
+  height:200px;
+  background: radial-gradient(circle at 60px 60px, #fff, #ccc);
+}
+
+#nose {
+  width:50px;
+  height:25px;
+}
+
+/* position customizations */
+
+.circle {
+  position:absolute;
+}
+
+#abdomen {
+  bottom:0px;
+  z-index:1;
+}
+
+#thorax {
+  bottom:250px;
+  left:50px;
+  z-index:2;
+}
+
+#head {
+  bottom:430px;
+  left:100px;
+  z-index:3;
+}
+
+.eye {
+  top:30px;
+}
+
+.eye#left {
+  margin-left:60px;
+}
+
+.eye#right {
+  margin-left:30px;
+}
+
+#nose {
+  bottom:25px;
+  right:45px;
+}
